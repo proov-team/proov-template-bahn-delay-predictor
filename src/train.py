@@ -1,4 +1,4 @@
-"""TRAIN: fit a classifier on a TIME-ORDERED split and prove it beats a baseline.
+"""TRAIN: fit a classifier on a TIME-ORDERED split with the baseline stated next to it.
 
 Stage 3 of the pipeline, and the core of the challenge. This is where the third common
 AI-agent mistake happens: an agent will often default to scikit-learn's `train_test_split`

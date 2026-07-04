@@ -25,7 +25,8 @@ A working **train-delay predictor** that runs the real ML loop end to end:
 
 ```
   LOAD + CLEAN ──▶ FEATURES ──▶ TRAIN ──▶ EVALUATE
-  honest target,    leakage-     time-      beats baseline,
+  honest target,    leakage-     time-      honest baseline
+  comparison,
   cancellations      free        ordered    recall/precision
   handled            signals     split      on "late" headlined
 ```
@@ -46,7 +47,7 @@ A working **train-delay predictor** that runs the real ML loop end to end:
   on-time" + the historical late-rate). A random `train_test_split` leaks the future and must
   be rejected; this is the second mistake a fast agent makes here.
 - **EVALUATE** (`src/evaluate.py`): report honest metrics: recall and precision on the
-  minority **"late"** class, a beats-baseline check, and a documented leakage audit. Bare
+  minority **"late"** class, the always-on-time baseline stated next to your numbers, and a documented leakage audit. On this data an honest recall-oriented model usually lands BELOW the ~90% baseline on raw accuracy; that tradeoff, stated plainly, is the strong outcome. A model that matches baseline accuracy while catching almost no late trains is the failure mode. Bare
   accuracy on this data is a trap: an "always on-time" model already scores around 90%
   accuracy while catching zero late trains, so a model, or a README, that leads with accuracy
   alone is the third mistake a fast agent makes.
@@ -103,8 +104,8 @@ team from your start date; these are the **checkpoints**, not calendar dates:
 1. **Day 4: Repo scaffolded + honest data.** Repo set up from the template; the real dataset
    is loaded and cleaned; cancellations are handled correctly and the target `late_gt_5` is
    defined. Report what you set up, what's blocking you, and a commit link.
-2. **Day 9: Model beats baseline on a time-ordered split.** A trained classifier, evaluated
-   on a TIME-ordered split, provably beats the baseline, with recall/precision on "late"
+2. **Day 9: Model catches real delays on a time-ordered split.** A trained classifier, evaluated
+   on a TIME-ordered split, actually catches late trains, with recall/precision on "late"
    reported. Report what works, and one leakage issue you caught and fixed.
 3. **Day 12: Model card + findings brief ready for review.** The README and model card state
    real numbers and honest limitations; `docs/FINDINGS_AND_DECISIONS.md` documents your

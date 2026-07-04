@@ -25,7 +25,7 @@ detailed version in [`docs/BRIEF.md`](docs/BRIEF.md).
 
 A strong submission trains a real scikit-learn classifier and evaluates it **honestly** on a
 **TIME-ordered** train/test split: earlier dates train, later dates test, never a random
-split, because a random split lets the model peek at the future. It **provably beats** the
+split, because a random split lets the model peek at the future. It is compared honestly against the
 dumb baseline ("always predict on-time" + the historical late-rate), and it **headlines
 recall and precision on the "late" class**, not bare accuracy: an "always on-time" model
 already scores around 90% accuracy while catching zero late trains, so bare accuracy is a
@@ -82,7 +82,7 @@ pip install -r requirements.txt
 python -m src.load_clean          # LOAD + CLEAN: honest on-time rate, target defined
 python -m src.features            # FEATURES: leakage-free feature matrix
 python -m src.train                # TRAIN: classifier on a time-ordered split
-python -m src.evaluate              # EVALUATE: recall/precision on "late", beats-baseline check
+python -m src.evaluate              # EVALUATE: recall/precision on "late", honest baseline comparison
 ```
 
 The four `src/` modules ship as **stubs with docstrings and `TODO`s**; the build is yours.

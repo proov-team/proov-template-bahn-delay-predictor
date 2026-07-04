@@ -11,7 +11,8 @@ What to report instead:
                              catch? This is what a worried commuter cares about most.
     - precision on "late": of the trains the model WARNED about, how many were actually
                              late? This is what determines how often the app cries wolf.
-    - a beats-baseline check: is recall/precision meaningfully better than the baseline
+    - an honest baseline comparison: state the always-on-time base rate next to your numbers
+      and own the accuracy tradeoff (catching late trains usually costs raw accuracy here)
                              computed in train.py?
     - a leakage audit: confirm (again) that no leaky column made it into the feature
                              matrix that trained this model.
