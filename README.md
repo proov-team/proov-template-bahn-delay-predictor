@@ -1,4 +1,4 @@
-[![ProoV](https://img.shields.io/badge/ProoV-Project-6C5CE7)](https://projectstudy.in)
+[![ProoV](https://img.shields.io/badge/ProoV-Project-6C5CE7)](https://goproov.com)
 
 # Bahn Delay Predictor: Will My Train Be Late?
 
@@ -12,7 +12,7 @@ Code, Cursor, or Copilot) and catching the mistakes it makes along the way.
 
 This is a real, company-grade challenge from ProoV, an independent virtual
 work-experience platform. Read the full brief on
-[projectstudy.in](https://projectstudy.in/explore/experience-bahn-delay-predictor), and the
+[goproov.com](https://goproov.com/explore/experience-bahn-delay-predictor), and the
 detailed version in [`docs/BRIEF.md`](docs/BRIEF.md).
 
 > **Not affiliated / illustrative.** This is an independent, ProoV-owned educational case

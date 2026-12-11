@@ -1,6 +1,6 @@
 # Challenge brief: Bahn Delay Predictor
 
-> A ProoV **Deep Project**. The interactive briefing on projectstudy.in is ungraded; your
+> A ProoV **Deep Project**. The interactive briefing on ProoV is ungraded; your
 > **grade comes only from the artifact you submit here**: this repo plus a short Findings &
 > Decisions brief. This document is the full version of the challenge.
 

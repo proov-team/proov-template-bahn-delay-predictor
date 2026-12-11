@@ -1,7 +1,7 @@
 # Schema reference: the in-app practice slice
 
 This is the exact schema of the small, **declared-synthetic** slice used in the interactive
-briefing on projectstudy.in (`bahn_delays.csv`, 46,000 rows, generated to mirror the real
+briefing on ProoV (`bahn_delays.csv`, 46,000 rows, generated to mirror the real
 Deutsche Bahn data's schema and distributions, not real records). Use it as a reference for
 what columns to expect from your real pull. See [`SOURCES.md`](SOURCES.md) for where to get
 the real thing.
